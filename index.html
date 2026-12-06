@@ -28,6 +28,7 @@
     <link rel="stylesheet" href="/src/hero-orders.scss" />
     <link rel="stylesheet" href="/src/custom-pages.scss" />
     <link rel="stylesheet" href="/src/feature-explorer.scss" />
+    <link rel="stylesheet" href="/src/pricing.scss" />
     <script
       defer
       src="https://pulse.ambrozkiewicz.com/tracker.js"
@@ -49,7 +50,8 @@
         <nav aria-label="Główna nawigacja">
           <a href="#jak-dziala">Jak to działa</a
           ><a href="#mozliwosci">Możliwości</a><a href="#demo">Demo</a
-          ><a href="#o-nas">O nas</a>
+          ><a href="#cennik">Cennik</a><a href="#o-nas">O nas</a
+          ><a href="/blog/">Blog</a>
         </nav>
         <div class="nav-actions">
           <a
@@ -95,116 +97,362 @@
                 >Umów demo</a
               >
             </div>
-            <p class="trust">
+            <!-- <p class="trust">
               Twoja marka <i>·</i> Twoja subdomena <i>·</i> Bez prowizji od
               sprzedaży
-            </p>
+            </p> -->
           </div>
-          <div class="order-scene" data-order-scene>
-            <div class="order-assembly">
-              <div class="assembly-heading">
-                <span>Zamówienia na dziś</span
-                ><small>TECHPOL · 12 SIERPNIA</small>
-              </div>
-              <div class="stacked-orders">
-                <article class="stacked-order">
-                  <span class="order-avatar">AK</span>
-                  <div class="order-main">
-                    <small>Ania Kowalska <span>09:41</span></small
-                    ><strong>Kurczak teriyaki</strong>
-                    <p class="order-quantity">1 posiłek · <b>32 zł</b></p>
-                  </div>
-                  <div class="order-meta">
-                    <div class="order-tags">
-                      <span class="order-tag order-tag--online"
-                        >Płatność on-line</span
-                      >
-                      <span class="order-payment-status">✓ Opłacone</span>
+          <figure
+            class="eatally-journey"
+            data-order-scene
+            aria-label="Jak działa Eatally: publikujesz menu, pracownicy zamawiają, a kuchnia otrzymuje gotową listę."
+          >
+            <div class="journey-stage" aria-hidden="true">
+              <div class="journey-orbit"></div>
+              <div class="journey-orbit journey-orbit--inner"></div>
+              <div class="journey-floor"></div>
+              <div class="journey-window">
+                <div class="journey-phone-speaker"></div>
+                <div class="journey-window-top">
+                  <span class="journey-catering"
+                    >Twój catering<span>Jedzenie, na które czekasz.</span></span
+                  ><span class="journey-menu-symbol">↗</span>
+                </div>
+                <div class="journey-menu-title">
+                  <small>ŚWIEŻO PRZYGOTOWANE</small
+                  ><strong>Co dziś na obiad?</strong
+                  ><span>Menu na dziś · Techpol</span>
+                </div>
+                <div class="journey-dishes">
+                  <div class="journey-dish journey-dish--teriyaki">
+                    <span class="journey-plate journey-plate--teriyaki"
+                      ><svg viewBox="0 0 64 64" fill="none">
+                        <ellipse cx="32" cy="34" rx="29" ry="25" fill="#fff" />
+                        <ellipse
+                          cx="32"
+                          cy="33"
+                          rx="23"
+                          ry="20"
+                          fill="#f0eade"
+                        />
+                        <path
+                          d="M13 30c2-13 18-15 24-7 5 7-3 20-13 20-8 0-13-5-11-13"
+                          fill="#fffdf5"
+                        />
+                        <path d="m30 22 17 4 4 8-7 10-19-6z" fill="#a3572b" />
+                        <path
+                          d="m33 25 13 3m-15 3 14 3m-16 2 12 4"
+                          stroke="#d58a48"
+                          stroke-width="3"
+                          stroke-linecap="round"
+                        />
+                        <path
+                          d="m44 19 6 1 4 8-8 2-6-5zM42 41l10-6 4 8-9 5z"
+                          fill="#738a42"
+                        />
+                        <path
+                          d="m27 26 3 1m7 4 3 1m-7 5 3 1"
+                          stroke="#f3d9a2"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                        /></svg
+                    ></span>
+                    <div class="journey-dish-copy">
+                      <strong>Kurczak teriyaki</strong
+                      ><small>Ryż jaśminowy, warzywa</small>
                     </div>
-                    <p class="order-delivery"><span>Dostawa do biura</span></p>
-                    <p class="order-delivery-detail">
-                      12:00–12:30 · recepcja, parter
-                    </p>
+                    <b class="journey-price">32 <small>zł</small></b
+                    ><span class="journey-selection">✓</span>
                   </div>
-                </article>
-                <article class="stacked-order">
-                  <span class="order-avatar">MN</span>
-                  <div class="order-main">
-                    <small>Marek Nowak <span>09:43</span></small
-                    ><strong>Schabowy + ziemniaki</strong>
-                    <p class="order-quantity">1 posiłek · <b>29 zł</b></p>
-                  </div>
-                  <div class="order-meta">
-                    <div class="order-tags">
-                      <span class="order-tag order-tag--cash"
-                        >Płatność gotówką</span
-                      >
-                      <span class="order-payment-status">Przy odbiorze</span>
+                  <div class="journey-dish journey-dish--schabowy">
+                    <span class="journey-plate journey-plate--schabowy"
+                      ><svg viewBox="0 0 64 64" fill="none">
+                        <ellipse cx="32" cy="34" rx="29" ry="25" fill="#fff" />
+                        <ellipse
+                          cx="32"
+                          cy="33"
+                          rx="23"
+                          ry="20"
+                          fill="#f0eade"
+                        />
+                        <path
+                          d="M14 24c8-9 24-7 25 2 1 8-11 17-20 13-7-3-10-9-5-15"
+                          fill="#c88a3f"
+                        />
+                        <path
+                          d="m18 26 12-2m-13 9 15-6m-9 9 9-5"
+                          stroke="#e8b667"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                        />
+                        <circle cx="44" cy="28" r="7" fill="#edce81" />
+                        <circle cx="40" cy="40" r="7" fill="#f4d893" />
+                        <path
+                          d="m43 19 4 5m-8 13 5 3"
+                          stroke="#78904e"
+                          stroke-width="2"
+                        />
+                        <path
+                          d="m15 43 9 4m-5-5 9 4"
+                          stroke="#819a53"
+                          stroke-width="3"
+                          stroke-linecap="round"
+                        /></svg
+                    ></span>
+                    <div class="journey-dish-copy">
+                      <strong>Schabowy</strong><small>Ziemniaki, surówka</small>
                     </div>
-                    <p class="order-delivery"><span>Odbiór osobisty</span></p>
-                    <p class="order-delivery-detail">
-                      12:15 · punkt w kantynie
-                    </p>
+                    <b class="journey-price">29 <small>zł</small></b>
                   </div>
-                </article>
-                <article class="stacked-order">
-                  <span class="order-avatar">KW</span>
-                  <div class="order-main">
-                    <small>Kasia Wiśniewska <span>09:45</span></small
-                    ><strong>Makaron wege</strong>
-                    <p class="order-quantity">1 posiłek · <b>27 zł</b></p>
-                  </div>
-                  <div class="order-meta">
-                    <div class="order-tags">
-                      <span class="order-tag order-tag--online"
-                        >Płatność on-line</span
-                      >
-                      <span class="order-payment-status">✓ Opłacone</span>
+                  <div class="journey-dish journey-dish--wege">
+                    <span class="journey-plate journey-plate--wege"
+                      ><svg viewBox="0 0 64 64" fill="none">
+                        <ellipse cx="32" cy="34" rx="29" ry="25" fill="#fff" />
+                        <ellipse
+                          cx="32"
+                          cy="33"
+                          rx="23"
+                          ry="20"
+                          fill="#f0eade"
+                        />
+                        <path
+                          d="M19 24c-7 8 19-4 23 3s-29 3-25 10 29-8 30-1-20 11-26 7"
+                          stroke="#dbb85e"
+                          stroke-width="5"
+                          stroke-linecap="round"
+                        />
+                        <circle cx="21" cy="25" r="4" fill="#d7724f" />
+                        <circle cx="42" cy="39" r="4" fill="#d7724f" />
+                        <path
+                          d="M33 18c9 0 9 7 0 8-4-4-4-6 0-8m-8 20c-10-1-10 7-2 8 4-2 4-5 2-8"
+                          fill="#758f49"
+                        /></svg
+                    ></span>
+                    <div class="journey-dish-copy">
+                      <strong>Makaron wege</strong
+                      ><small>Pesto, pomidorki, bazylia</small>
                     </div>
-                    <p class="order-delivery"><span>Dostawa pod drzwi</span></p>
-                    <p class="order-delivery-detail">
-                      12:30–13:00 · piętro 2, pokój 204
-                    </p>
+                    <b class="journey-price">27 <small>zł</small></b>
                   </div>
-                </article>
-              </div>
-              <div class="assembly-summary">
-                <div>
-                  <small>ŁĄCZNIE POSIŁKÓW</small
-                  ><strong
-                    ><span
-                      data-meal-count
-                      style="font: inherit; letter-spacing: inherit"
-                      >0</span
-                    >
-                    <span data-meal-label>posiłków</span></strong
+                </div>
+                <div class="journey-publish">
+                  <span class="journey-publish-before"
+                    >Opublikuj menu <span>↗</span></span
+                  ><span class="journey-publish-after"
+                    >✓ Menu opublikowane</span
                   >
                 </div>
-                <div>
-                  <small>WARTOŚĆ ZAMÓWIEŃ</small
-                  ><strong
-                    ><span
-                      data-order-total
-                      style="font: inherit; letter-spacing: inherit"
-                      >0</span
-                    >
-                    <span>zł</span></strong
-                  >
+                <div class="journey-checkout">
+                  <span>Razem <b>32 zł</b></span
+                  ><strong>Zamawiam i płacę <span>→</span></strong>
                 </div>
+                <div class="journey-paid">
+                  <span>✓</span><strong>Obiad zamówiony!</strong
+                  ><small>Do zobaczenia przy lunchu.</small
+                  ><b>32 zł · Opłacone</b>
+                </div>
+                <div class="journey-receipt">
+                  <div class="journey-receipt-head">
+                    <span>LISTA DLA KUCHNI</span><span>✓ Zamknięta</span>
+                  </div>
+                  <div class="journey-receipt-title">
+                    <strong>Techpol</strong
+                    ><span>Dzisiaj · dostawa do biura</span>
+                  </div>
+                  <div class="journey-receipt-rule"></div>
+                  <div class="journey-receipt-row journey-receipt-row--first">
+                    <b>2<span>×</span></b>
+                    <div>
+                      <strong>Kurczak teriyaki</strong
+                      ><small>Ryż jaśminowy, warzywa</small>
+                    </div>
+                    <span>64 zł</span>
+                  </div>
+                  <div class="journey-receipt-row journey-receipt-row--second">
+                    <b>1<span>×</span></b>
+                    <div>
+                      <strong>Schabowy</strong><small>Ziemniaki, surówka</small>
+                    </div>
+                    <span>29 zł</span>
+                  </div>
+                  <div class="journey-receipt-total">
+                    <span>Łącznie <b>3 posiłki</b></span
+                    ><strong>93 <small>zł</small></strong>
+                  </div>
+                  <div class="journey-delivery">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                    >
+                      <path d="M3 5h11v12H3zM14 10h4l3 4v3h-7" />
+                      <circle cx="7" cy="18" r="2" fill="#f6f2e8" />
+                      <circle cx="18" cy="18" r="2" fill="#f6f2e8" />
+                    </svg>
+                    <div>
+                      <strong>12:00–12:30</strong><span>Recepcja · parter</span>
+                    </div>
+                    <span>TECHPOL</span>
+                  </div>
+                </div>
+                <svg
+                  class="journey-receipt-tear"
+                  viewBox="0 0 310 406"
+                  preserveAspectRatio="none"
+                  fill="none"
+                >
+                  <path
+                    d="M3.5 .5 H306.5 Q309.5 .5 309.5 3.5 V397.5 L303.32 405.5 L297.14 397.5 L290.96 405.5 L284.78 397.5 L278.60 405.5 L272.42 397.5 L266.24 405.5 L260.06 397.5 L253.88 405.5 L247.70 397.5 L241.52 405.5 L235.34 397.5 L229.16 405.5 L222.98 397.5 L216.80 405.5 L210.62 397.5 L204.44 405.5 L198.26 397.5 L192.08 405.5 L185.90 397.5 L179.72 405.5 L173.54 397.5 L167.36 405.5 L161.18 397.5 L155.00 405.5 L148.82 397.5 L142.64 405.5 L136.46 397.5 L130.28 405.5 L124.10 397.5 L117.92 405.5 L111.74 397.5 L105.56 405.5 L99.38 397.5 L93.20 405.5 L87.02 397.5 L80.84 405.5 L74.66 397.5 L68.48 405.5 L62.30 397.5 L56.12 405.5 L49.94 397.5 L43.76 405.5 L37.58 397.5 L31.40 405.5 L25.22 397.5 L19.04 405.5 L12.86 397.5 L6.68 405.5 L0.50 397.5 V3.5 Q.5 .5 3.5 .5 Z"
+                    fill="#fffefa"
+                    stroke="#34372e"
+                    stroke-width="1"
+                    vector-effect="non-scaling-stroke"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="journey-qr">
+                <svg viewBox="0 0 29 29" fill="currentColor">
+                  <path
+                    d="M2 2h7v7H2zm1 1v5h5V3zM4 4h3v3H4zM20 2h7v7h-7zm1 1v5h5V3zM22 4h3v3h-3zM2 20h7v7H2zm1 1v5h5v-5zM4 22h3v3H4z"
+                    fill-rule="evenodd"
+                  />
+                  <path
+                    d="M11 2h2v3h-2zm4 0h3v2h-3zm-4 5h3v4h-3zm5-2h2v5h-2zM2 11h4v2H2zm5 0h2v5H7zm-5 4h3v3H2zm9-2h2v4h-2zm4-1h4v2h-4zm0 4h2v3h-2zm4-5h3v3h-3zm5 0h3v2h-3zm-3 5h6v2h-6zm-10 4h3v2h-3zm0 5h2v2h-2zm5-4h3v6h-3zm5-1h2v3h-2zm3 1h3v2h-3zm-3 4h6v2h-6z"
+                  />
+                </svg>
+                <div>
+                  <strong>Menu dla Twojej firmy</strong
+                  ><span>Skanujesz. Wybierasz. Gotowe.</span>
+                </div>
+                <span class="journey-qr-arrow">↗</span>
+              </div>
+              <div class="journey-order journey-order--ania">
+                <span class="journey-avatar">AK</span>
+                <div>
+                  <small>Ania zamawia</small><strong>Kurczak teriyaki</strong>
+                </div>
+                <b>1×</b><span class="journey-order-check">✓</span>
+              </div>
+              <div class="journey-order journey-order--marek">
+                <span class="journey-avatar">MN</span>
+                <div><small>Marek zamawia</small><strong>Schabowy</strong></div>
+                <b>1×</b><span class="journey-order-check">✓</span>
+              </div>
+              <div class="journey-order journey-order--kasia">
+                <span class="journey-avatar">KW</span>
+                <div>
+                  <small>Kasia zamawia</small><strong>Kurczak teriyaki</strong>
+                </div>
+                <b>1×</b><span class="journey-order-check">✓</span>
+              </div>
+              <div class="journey-deadline">
+                <span class="journey-clock"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  >
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M12 6v6l4 2" /></svg
+                ></span>
+                <div><small>KONIEC ZAMÓWIEŃ</small><strong>10:00</strong></div>
+                <span>✓</span>
+              </div>
+              <div class="journey-ready">
+                <span>✓</span>
+                <div>
+                  <strong>Gotowe dla kuchni.</strong
+                  ><small>Wszystko na jednej liście.</small>
+                </div>
+              </div>
+              <div class="journey-note">
+                Mniej zbierania.<br /><em>Więcej gotowania.</em
+                ><svg viewBox="0 0 65 40" fill="none">
+                  <path
+                    d="M3 3c25 0 29 9 29 33m-9-10 9 10 9-10"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
               </div>
             </div>
-            <div class="assembly-footer">
-              <span>Przykładowe zamówienia</span
-              ><button
-                class="scene-toggle"
-                type="button"
-                data-motion-toggle
-                aria-label="Powtórz animację zamówień"
+            <figcaption class="journey-caption">
+              <span data-journey-caption>Ty zajmujesz się gotowaniem.</span>
+            </figcaption>
+            <div class="journey-bottom">
+              <div
+                class="journey-steps"
+                role="group"
+                aria-label="Etapy działania Eatally"
               >
-                Powtórz
+                <button
+                  type="button"
+                  class="journey-step is-active"
+                  data-journey-seek="0"
+                  aria-label="Pokaż etap: menu"
+                  aria-pressed="true"
+                >
+                  <span>01</span> Menu<i></i>
+                </button>
+                <button
+                  type="button"
+                  class="journey-step"
+                  data-journey-seek="4200"
+                  aria-label="Pokaż etap: zamówienia"
+                  aria-pressed="false"
+                >
+                  <span>02</span> Zamówienia<i></i>
+                </button>
+                <button
+                  type="button"
+                  class="journey-step"
+                  data-journey-seek="9500"
+                  aria-label="Pokaż etap: kuchnia"
+                  aria-pressed="false"
+                >
+                  <span>03</span> Kuchnia<i></i>
+                </button>
+              </div>
+              <button
+                class="journey-control"
+                type="button"
+                data-journey-toggle
+                aria-label="Zatrzymaj animację"
+              >
+                <svg
+                  class="journey-icon-pause"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <rect x="6" y="4" width="2.5" height="12" rx="1" />
+                  <rect x="11.5" y="4" width="2.5" height="12" rx="1" /></svg
+                ><svg
+                  class="journey-icon-play"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path d="m7 4 9 6-9 6z" /></svg
+                ><svg
+                  class="journey-icon-replay"
+                  viewBox="0 0 20 20"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  aria-hidden="true"
+                >
+                  <path d="M4 8a6 6 0 1 1 0 5M4 3v5h5" />
+                </svg>
               </button>
             </div>
-          </div>
+            <p class="journey-example">Przykładowy przebieg zamówień</p>
+          </figure>
         </div>
       </section>
 
@@ -234,13 +482,18 @@
               </article>
             </div>
             <div class="solution">
-              <h2>Z Eatally wygląda to inaczej.</h2>
+              <h2>Więcej zamówień. Sprawniejsza obsługa.</h2>
               <p>
                 Każda firma otrzymuje własny dostęp do Twojego menu. Pracownicy
-                sami składają zamówienia, a o ustalonej godzinie system
-                automatycznie zamyka listę.
+                sami zamawiają, a Eatally automatycznie zbiera zamówienia i o
+                ustalonej godzinie zamyka listę. Kuchnia otrzymuje gotowe
+                zestawienie — bez ręcznego przepisywania i liczenia.
               </p>
-              <p>Ty otrzymujesz gotowe zestawienie.</p>
+              <p>
+                Eatally ułatwia skalowanie biznesu: możesz obsługiwać kolejne
+                firmy i przyjmować więcej zamówień, a mniej czasu poświęcać na
+                ich ręczne zbieranie.
+              </p>
             </div>
           </div>
         </div>
@@ -769,34 +1022,12 @@
               <div class="feature-preview-stage" aria-hidden="true">
                 <div class="feature-preview-notifications">
                   <div class="feature-preview">
-                    <span class="feature-preview-envelope"></span>
-                    <div class="feature-notification-content">
-                      <div class="feature-notification-meta">
-                        <span>E-mail</span><span>teraz</span>
-                      </div>
-                      <strong>Nowe zamówienie #1042</strong>
-                    </div>
+                    <span class="feature-preview-envelope"></span
+                    ><span>Lista zamówień jest gotowa</span>
                   </div>
                   <div class="feature-preview">
-                    <svg
-                      class="feature-notification-bell"
-                      width="18"
-                      height="18"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.5"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4" />
-                    </svg>
-                    <div class="feature-notification-content">
-                      <div class="feature-notification-meta">
-                        <span>Push</span><span>teraz</span>
-                      </div>
-                      <strong>Nowe zamówienie #1042</strong>
-                    </div>
+                    <span class="feature-preview-clock"></span>
+                    <span><strong>Push</strong><br />Zamówienia do 10:00</span>
                   </div>
                 </div>
               </div>
@@ -843,6 +1074,103 @@
                 rel="noopener"
                 >Otwórz panel demo <span aria-hidden="true">↗</span></a
               >
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="pricing" id="cennik" aria-labelledby="pricing-title">
+        <div class="wrap">
+          <div class="pricing-heading">
+            <h2 id="pricing-title">Jeden abonament. Całe Eatally.</h2>
+            <p>
+              Wszystko, czego potrzebujesz do codziennej obsługi zamówień. Ze
+              spotkaniem online, które pomoże Ci zacząć.
+            </p>
+          </div>
+
+          <div class="pricing-plan">
+            <div class="pricing-summary">
+              <span class="pricing-label">Abonament dla Twojego cateringu</span>
+              <div>
+                <p class="pricing-amount">
+                  <strong>199</strong><span>zł netto<br />/ miesiąc</span>
+                </p>
+                <!-- <p class="pricing-commission">0% prowizji Eatally od zamówień</p> -->
+                <a class="button primary" href="#start"
+                  >Utwórz stronę cateringu</a
+                >
+              </div>
+              <p class="pricing-payment-note">
+                Opłaty operatora płatności online rozliczane osobno.
+              </p>
+            </div>
+            <div class="pricing-included">
+              <h3>Wszystkie funkcje w cenie</h3>
+              <ul>
+                <li>Twoja strona z menu i zamówieniami online</li>
+                <li>Menu na konkretne dni i godziny zamawiania</li>
+                <li>Grupy firmowe, linki i kody QR dla klientów</li>
+                <li>Automatyczne zestawienia dla kuchni</li>
+                <li>Strefy dostaw i płatności online</li>
+                <li>Powiadomienia e-mail i push</li>
+              </ul>
+              <p class="pricing-hosting">
+                Hosting, aktualizacje i adres
+                <strong>nazwa.eatally.pl</strong> w cenie.
+              </p>
+            </div>
+          </div>
+
+          <div class="pricing-extras">
+            <article class="pricing-onboarding">
+              <div class="pricing-extra-heading">
+                <span class="pricing-tag">W cenie abonamentu</span>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 32 32"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="3" y="6" width="19" height="20" rx="4" />
+                  <path d="m22 13 7-4v14l-7-4" />
+                  <circle cx="12.5" cy="13" r="3" />
+                  <path d="M7 22c0-5 11-5 11 0" />
+                </svg>
+              </div>
+              <h3>Pierwszy krok zrobimy razem.</h3>
+              <p>
+                Jednorazowe spotkanie wdrożeniowe online. Pomożemy Ci ustawić
+                menu, grupy firmowe i płatności oraz pokażemy, jak obsługiwać
+                codzienne zamówienia.
+              </p>
+              <a
+                class="pricing-text-link"
+                href="#kontakt"
+                data-contact-modal
+                data-contact-kind="onboarding"
+                >Umów spotkanie wdrożeniowe</a
+              >
+            </article>
+            <article class="pricing-domain">
+              <div class="pricing-extra-heading">
+                <span class="pricing-tag">Opcjonalnie</span>
+                <span class="pricing-domain-mark" aria-hidden="true">www.</span>
+              </div>
+              <h3>Wolisz własną domenę?</h3>
+              <p>
+                Podłączymy ją do Twojej strony w Eatally. Klienci będą zamawiać
+                pod Twoim adresem.
+              </p>
+              <p class="pricing-domain-price">
+                <strong>99 zł netto</strong><span>jednorazowo</span>
+              </p>
+              <p class="pricing-domain-note">
+                Zakup i odnowienie domeny po Twojej stronie.
+              </p>
             </article>
           </div>
         </div>
@@ -932,60 +1260,19 @@
       <div class="wrap">
         <a class="logo" href="/" data-scroll-top>eatally</a>
         <span>System zamówień dla cateringów obsługujących firmy.</span>
+        <a href="/blog/">Blog</a>
         <a href="mailto:eatally@ambrozkiewicz.com">eatally@ambrozkiewicz.com</a
         ><span>© 2026</span>
       </div>
     </footer>
 
-    <dialog class="contact-dialog" id="kontakt" aria-labelledby="contact-title">
-      <div class="dialog-layout">
-        <button class="dialog-close" type="button" aria-label="Zamknij">
-          ×
-        </button>
-        <div class="dialog-copy">
-          <h2 id="contact-title" tabindex="-1">Umów demo</h2>
-          <p>
-            Odezwiemy się w ciągu jednego dnia roboczego i pokażemy Eatally na
-            przykładzie Twojego cateringu.
-          </p>
-        </div>
-        <form
-          class="contact-form"
-          action="https://api.web3forms.com/submit"
-          method="POST"
-        >
-          <input
-            type="hidden"
-            name="access_key"
-            value="a2a3d410-fde3-415e-b42c-b34c2f70ab68"
-          /><input
-            type="hidden"
-            name="subject"
-            value="Nowe demo Eatally"
-          /><label>Imię<input name="name" required autocomplete="name" /></label
-          ><label
-            >Nazwa cateringu<input
-              name="restaurant"
-              required
-              autocomplete="organization" /></label
-          ><label
-            >E-mail<input
-              name="email"
-              type="email"
-              required
-              autocomplete="email" /></label
-          ><label
-            ><span>Telefon <small>opcjonalnie</small></span
-            ><input name="phone" type="tel" autocomplete="tel" /></label
-          ><button class="button primary" type="submit">Umów demo</button>
-          <p class="form-status" role="status" aria-live="polite"></p>
-        </form>
-      </div>
-    </dialog>
+    <!-- contact:dialog -->
 
     <script type="module" src="/src/hero-orders.js"></script>
     <script type="module" src="/src/custom-pages.js"></script>
     <script type="module" src="/src/feature-explorer.js"></script>
+    <script type="module" src="/src/navigation.js"></script>
+    <script type="module" src="/src/contact.js"></script>
     <script>
       const launchName = document.querySelector("#launch-name");
       const launchSubdomain = document.querySelector("#launch-subdomain");
@@ -1014,61 +1301,6 @@
         () => header.classList.toggle("scrolled", scrollY > 16),
         { passive: true },
       );
-      document.querySelectorAll("[data-scroll-top]").forEach((link) =>
-        link.addEventListener("click", (e) => {
-          e.preventDefault();
-          history.replaceState(null, "", location.pathname + location.search);
-          window.scrollTo({ top: 0, behavior: "smooth" });
-        }),
-      );
-      const dialog = document.querySelector("#kontakt");
-      document.querySelectorAll("[data-contact-modal]").forEach((el) =>
-        el.addEventListener("click", (e) => {
-          e.preventDefault();
-          dialog.showModal();
-          window.analytics?.track("open_contact", { form: "contact" });
-          requestAnimationFrame(() =>
-            dialog
-              .querySelector("#contact-title")
-              .focus({ preventScroll: true }),
-          );
-        }),
-      );
-      dialog
-        .querySelector(".dialog-close")
-        .addEventListener("click", () => dialog.close());
-      dialog.addEventListener("click", (e) => {
-        if (e.target === dialog) dialog.close();
-      });
-      const form = dialog.querySelector("form");
-      form.addEventListener("submit", async (e) => {
-        e.preventDefault();
-        const button = form.querySelector("button");
-        const status = form.querySelector(".form-status");
-        button.disabled = true;
-        button.textContent = "Wysyłanie…";
-        try {
-          const response = await fetch(form.action, {
-            method: "POST",
-            body: new FormData(form),
-            headers: { Accept: "application/json" },
-          });
-          if (!response.ok) throw new Error();
-          form.reset();
-          status.classList.remove("is-error");
-          status.classList.add("is-success");
-          status.textContent = "Dziękujemy. Odezwiemy się wkrótce.";
-          button.textContent = "Wysłano ✓";
-          window.analytics?.track("send_contact", { form: "contact" });
-        } catch {
-          status.classList.remove("is-success");
-          status.classList.add("is-error");
-          status.textContent =
-            "Nie udało się wysłać. Napisz: eatally@ambrozkiewicz.com";
-          button.disabled = false;
-          button.textContent = "Spróbuj ponownie";
-        }
-      });
     </script>
   </body>
 </html>

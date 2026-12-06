@@ -29,6 +29,9 @@ button,
 input {
   font: inherit;
 }
+p {
+  font-family: var(--ea-font-body);
+}
 p,
 h1,
 h2,
@@ -69,6 +72,7 @@ h3 {
   gap: 40px;
 }
 .logo {
+  font-family: var(--ea-font-brand);
   font-size: 30px;
   font-weight: 700;
   letter-spacing: -2px;
@@ -124,7 +128,7 @@ input:focus-visible {
   outline-offset: 3px;
 }
 .eyebrow {
-  font: 500 10px/1.4 var(--ea-font-data);
+  font: 500 10px/1.4 var(--ea-font-body);
   letter-spacing: 1.3px;
   text-transform: uppercase;
 }
@@ -389,10 +393,6 @@ h3 {
   font-size: 15px;
   line-height: 1.7;
 }
-.solution > p + p {
-  color: $white;
-  font-weight: 700;
-}
 
 .process {
   padding: 125px 0;
@@ -457,7 +457,7 @@ h3 {
   box-shadow: none;
 }
 .sheet-label {
-  font: 500 8px var(--ea-font-data);
+  font: 500 8px var(--ea-font-body);
   color: $muted;
 }
 .kitchen-sheet h3 {
