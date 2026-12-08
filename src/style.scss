@@ -1694,6 +1694,8 @@ h3 {
   .flow li,
   .flow li + li {
     padding: 24px 0;
+  }
+  .flow li:not(:last-child) {
     border-right: 0;
     border-bottom: 1px solid $line;
   }
@@ -2303,8 +2305,16 @@ h3 {
 
 .product-page .product-cta {
   margin-top: 12px;
+}
+
+.product-page .product-cta,
+.blog-page .blog-cta {
   background: $ink;
   color: $paper;
+
+  > .blog-kicker {
+    color: inherit;
+  }
 
   @media (min-width: 761px) {
     display: grid;
@@ -2312,7 +2322,8 @@ h3 {
     align-items: center;
     column-gap: 32px;
 
-    > h2 {
+    > h2,
+    > .blog-kicker {
       grid-column: 1 / -1;
     }
 
@@ -2331,10 +2342,21 @@ h3 {
       border-color: $white;
       color: $ink;
     }
+  }
 
-    &:focus-visible {
-      outline-color: $yellow;
-    }
+  .button:focus-visible {
+    outline-color: $yellow;
+  }
+}
+
+.blog-page .blog-cta .button.secondary {
+  background: transparent;
+  border-color: $paper;
+  color: $paper;
+
+  &:hover:not(:disabled) {
+    background: $paper;
+    color: $ink;
   }
 }
 
@@ -2364,5 +2386,44 @@ h3 {
 
   main section[id] {
     scroll-margin-top: 145px;
+  }
+}
+
+@media (max-width: 650px) {
+  .header .nav {
+    gap: 4px 8px !important;
+  }
+
+  .header .nav .site-nav {
+    justify-content: center;
+    gap: 4px !important;
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 8px;
+    }
+  }
+
+  .header .nav-actions .button {
+    padding-inline: 12px;
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 360px) and (max-width: 650px) {
+  .header .nav {
+    flex-wrap: nowrap;
+  }
+
+  .header .nav .site-nav {
+    flex: 1 0 auto;
+    flex-wrap: nowrap;
+    order: 0;
+  }
+
+  main section[id] {
+    scroll-margin-top: 90px;
   }
 }
