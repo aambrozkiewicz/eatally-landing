@@ -1,5 +1,6 @@
 import post from "./posts/efektywne-zbieranie-zamowien.js";
-import { escapeHtml as e, header, footer, cta } from "./components.js";
+import { cta } from "./components.js";
+import { escapeHtml as e, header, footer, pageMetadata, siteUrl } from "../site.js";
 import { contactDialog } from "../contact-dialog.js";
 
 export const posts = [post].sort((a, b) => b.date.localeCompare(a.date));
@@ -14,7 +15,7 @@ export function renderBlog(page) {
   const article = page.post;
   const title = article ? `${article.title} | Eatally` : "Blog Eatally — zamówienia i sprzedaż w gastronomii";
   const description = article?.description ?? "Praktyczne artykuły o zamówieniach online, sprzedaży i budowaniu własnej marki dla restauracji oraz cateringów.";
-  const url = `https://eatally.pl${page.path}`;
+  const url = siteUrl + page.path;
   const schema = article ? {
     "@context": "https://schema.org", "@type": "BlogPosting", headline: article.title,
     description, datePublished: article.date, dateModified: article.date, inLanguage: "pl-PL",
@@ -23,12 +24,11 @@ export function renderBlog(page) {
   } : {
     "@context": "https://schema.org", "@type": "Blog", name: "Blog Eatally", description, url, inLanguage: "pl-PL",
   };
-  const head = `<title>${e(title)}</title><meta name="description" content="${e(description)}"><link rel="canonical" href="${url}">
-    <meta property="og:type" content="${article ? "article" : "website"}"><meta property="og:locale" content="pl_PL"><meta property="og:site_name" content="Eatally"><meta property="og:title" content="${e(title)}"><meta property="og:description" content="${e(description)}"><meta property="og:url" content="${url}">
+  const head = `${pageMetadata({ path: page.path, title, description, type: article ? "article" : "website" })}
     ${article ? `<meta property="article:published_time" content="${article.date}">` : ""}
     <script type="application/ld+json">${JSON.stringify(schema).replace(/</g, "\\u003c")}</script>`;
   const body = article ? renderArticle(article) : renderIndex();
-  return { head, body: `${header()}<main id="main">${body}</main>${footer()}${contactDialog()}` };
+  return { head, body: `${header(page.path)}<main id="main">${body}</main>${footer(page.path)}${contactDialog()}` };
 }
 
 function renderIndex() {

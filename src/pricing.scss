@@ -6,13 +6,12 @@
   padding-bottom: clamp(64px, 8vw, 112px);
   background: #f6f2e8;
   color: var(--pricing-ink);
-  scroll-margin-top: 74px;
 }
 
 .pricing-heading {
   max-width: none;
   margin-bottom: 40px;
-  h2 {
+  h1 {
     margin-bottom: 5px;
     font: 600 clamp(38px, 5vw, 64px)/1.04 var(--ea-font-display);
     letter-spacing: -0.045em;
@@ -28,7 +27,7 @@
 
 .pricing-plan {
   display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   overflow: hidden;
   border: 1px solid var(--pricing-ink);
   border-radius: 18px;
@@ -65,18 +64,27 @@
 .pricing-amount {
   display: flex;
   align-items: center;
-  gap: 18px;
+  justify-content: center;
+  gap: 6px clamp(10px, 2vw, 18px);
   margin: 20px 0 18px;
 
   strong {
-    font-size: clamp(76px, 8vw, 112px);
+    font-size: clamp(64px, 8vw, 112px);
     line-height: 1;
     letter-spacing: -0.065em;
     font-weight: 600;
+    white-space: nowrap;
   }
-  span {
-    font-size: 17px;
-    line-height: 1.5;
+
+  .pricing-from {
+    font-size: 0.32em;
+    letter-spacing: normal;
+  }
+
+  .pricing-unit {
+    font-size: 16px;
+    line-height: 1.3;
+    white-space: nowrap;
   }
 }
 .pricing-commission {
@@ -92,7 +100,7 @@
 
 .pricing-included {
   padding: clamp(28px, 4vw, 48px);
-  h3 {
+  h2 {
     margin-bottom: 24px;
     font-size: 22px;
     letter-spacing: -0.025em;
@@ -141,7 +149,7 @@
     padding: clamp(24px, 3vw, 36px);
     border-radius: 18px;
   }
-  h3 {
+  h2 {
     margin: 24px 0 14px;
     font-size: clamp(23px, 2.5vw, 30px);
     line-height: 1.15;
@@ -222,9 +230,6 @@
 }
 
 @media (max-width: 760px) {
-  .pricing {
-    scroll-margin-top: 66px;
-  }
   .pricing-plan,
   .pricing-extras {
     grid-template-columns: 1fr;
@@ -233,8 +238,12 @@
     border-right: 0;
     border-bottom: 1px solid var(--pricing-ink);
   }
-  .pricing-amount strong {
-    font-size: 88px;
+  .pricing-amount {
+    flex-wrap: wrap;
+
+    strong {
+      font-size: clamp(58px, 15vw, 88px);
+    }
   }
   .pricing-heading {
     margin-bottom: 28px;

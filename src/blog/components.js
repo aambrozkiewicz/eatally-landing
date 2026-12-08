@@ -1,17 +1,4 @@
-export const escapeHtml = value => String(value).replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[char]));
-
-export function header() {
-  return `<a class="skip" href="#main">Przejdź do treści</a>
-    <header class="header"><div class="wrap nav">
-      <a class="logo" href="/" aria-label="Eatally — strona główna">eatally</a>
-      <nav aria-label="Główna nawigacja"><a href="/#jak-dziala">Jak to działa</a><a href="/#cennik">Cennik</a><a href="/blog/" aria-current="true">Blog</a></nav>
-      <div class="nav-actions"><a class="button secondary small" href="/#start">Poznaj Eatally</a></div>
-    </div></header>`;
-}
-
-export function footer() {
-  return `<footer class="blog-footer"><div class="wrap"><a class="logo" href="/">eatally</a><span>Więcej czasu na dobrą kuchnię.</span><a href="/blog/">Blog</a><a href="mailto:eatally@ambrozkiewicz.com">eatally@ambrozkiewicz.com</a><span>© 2026</span></div></footer>`;
-}
+import { escapeHtml } from "../site.js";
 
 export function cta() {
   return `<aside class="blog-cta" aria-labelledby="blog-cta-title"><p class="blog-kicker">Twoja kuchnia. Twoja marka.</p><h2 id="blog-cta-title">Daj klientom prosty sposób<br>na kolejne zamówienie.</h2><p>Zobacz, jak wygląda menu, zamówienie i płatność w Eatally. Potem sprawdź, jak ten proces może działać w Twoim lokalu.</p><div class="blog-actions"><a class="button primary" href="https://demo.eatally.pl/" target="_blank" rel="noopener">Sprawdź demo</a><a class="button secondary" href="#kontakt" data-contact-modal>Porozmawiajmy o Twoim lokalu</a></div></aside>`;

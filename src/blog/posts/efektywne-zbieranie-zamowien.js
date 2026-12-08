@@ -28,7 +28,7 @@ export default {
       <section id="prostsza-droga"><h2>Od menu do płatności bez czekania na odpowiedź</h2>
       <p>Klient powinien od razu wiedzieć, co może zamówić, ile zapłaci i jakie są zasady dostawy. Aktualne menu, czytelne ceny oraz godziny przyjmowania zamówień ograniczają potrzebę dopytywania. Możliwość złożenia zamówienia i zapłacenia online domyka proces w jednym miejscu.</p>
       <p>W Eatally możesz udostępnić menu na konkretne dni, ustawić godziny zamawiania, określić strefy dowozu i przyjmować płatności online. Klient wybiera posiłek na stronie Twojego lokalu, a zamówienia trafiają do systemu. Automatyczne zestawienie dla kuchni pomaga przygotować odpowiednią liczbę porcji bez ręcznego łączenia kilku źródeł.</p>
-      <p>Przy obsłudze firm przydają się grupy, dedykowane linki i kody QR. Zamiast codziennie rozsyłać menu i zbierać odpowiedzi, możesz kierować pracowników do jednego miejsca zamawiania. Link w firmowym komunikatorze albo kod QR w pokoju socjalnym skraca drogę do lunchu.</p>
+      <p>Przy <a href="/rozwiazania/zamowienia-dla-firm/">zbieraniu zamówień dla firm</a> przydają się grupy, dedykowane linki i kody QR. Zamiast codziennie rozsyłać menu i zbierać odpowiedzi, możesz kierować pracowników do jednego miejsca zamawiania. Link w firmowym komunikatorze albo kod QR w pokoju socjalnym skraca drogę do lunchu.</p>
       ${groupOrderCard()}</section>
 
       <section id="wieksza-sprzedaz"><h2>Jak sprawniejsze zbieranie zamówień wspiera sprzedaż?</h2>
@@ -46,7 +46,7 @@ export default {
       <p>White label oznacza, że korzystasz z gotowej technologii do sprzedaży pod własną marką. W przypadku Eatally klient zamawia u Twojej restauracji lub cateringu. Eatally dostarcza system, a rozpoznawalność budujesz Ty: swoją nazwą, ofertą i doświadczeniem zakupu.</p>
       <p>To ważne zwłaszcza wtedy, gdy zdobywasz klientów przez polecenia, współpracę z firmami czy własne materiały promocyjne. Kierując ich do swojej strony zamówień, utrwalasz prosty nawyk: „lunch zamawiam w tej restauracji”. Każdy udany zakup wzmacnia skojarzenie z Twoim lokalem.</p>
       <ul><li><strong>Spójne doświadczenie.</strong> Od polecenia i menu po złożenie zamówienia klient spotyka Twoją markę.</li><li><strong>Własne miejsce do promocji.</strong> W materiałach dla firm, na opakowaniach i w social mediach możesz podawać ten sam adres zamówień.</li><li><strong>Gotowa technologia.</strong> Nie musisz budować od podstaw własnego systemu zamówień, aby sprzedawać pod swoim szyldem.</li></ul>
-      <p>Eatally działa w modelu abonamentowym i nie pobiera prowizji od wartości zamówień. Opłaty operatora płatności online są rozliczane osobno. Przy porównywaniu rozwiązań uwzględnij pełne koszty, a aktualne warunki sprawdź w <a href="/#cennik">cenniku Eatally</a>.</p>
+      <p>Eatally działa w modelu abonamentowym i nie pobiera prowizji od wartości zamówień. Opłaty operatora płatności online są rozliczane osobno. Przy porównywaniu rozwiązań uwzględnij pełne koszty, a aktualne warunki sprawdź w <a href="/cennik/">cenniku Eatally</a>.</p>
       <div class="article-note article-note--brand"><strong>Klient wraca do Twojej restauracji.</strong><p>Eatally jest zapleczem technologicznym. Nazwa, którą klient zapamiętuje i poleca znajomym, należy do Twojego lokalu.</p></div></section>
 
       <section id="wdrozenie"><h2>Od czego zacząć w swoim lokalu?</h2>
