@@ -170,8 +170,8 @@ export const productPages = [
         "Tak. Klient dodaje dostępne dania do koszyka i przechodzi do formularza zamówienia na stronie cateringu.",
       ],
       [
-        "Czy mogę udostępnić menu pracownikom firmy?",
-        "Tak. Udostępnij im link lub kod QR grupy dostawy, aby ich zamówienia trafiały do odpowiedniej grupy.",
+        "Czy mogę udostępnić menu pracownikom firmy, z którymi współpracujemy?",
+        "Tak. Udostępnij im link lub kod QR grupy dostawy, aby ich zamówienia trafiały do odpowiedniej grupy. Linki są prywatne, dostępne tylko dla osób, które je otrzymają.",
       ],
     ],
     related: [orders, billing, articlePath],
