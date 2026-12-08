@@ -4,9 +4,9 @@ const scrollBehavior = () =>
     : "smooth";
 
 document
-  .querySelectorAll('a[href^="#"]:not([data-contact-modal]), [data-scroll-top]')
-  .forEach((link) => {
-    link.addEventListener("click", (event) => {
+  .querySelectorAll('a[href^="#"]:not([data-contact-modal]), [data-scroll-top], button[data-scroll-to]')
+  .forEach((control) => {
+    control.addEventListener("click", (event) => {
       if (
         event.button !== 0 ||
         event.metaKey ||
@@ -15,10 +15,12 @@ document
         event.altKey
       ) return;
 
-      const scrollTop = link.hasAttribute("data-scroll-top");
+      const scrollTop = control.hasAttribute("data-scroll-top");
       const target = scrollTop
         ? document.querySelector("main")
-        : document.getElementById(link.getAttribute("href").slice(1));
+        : document.getElementById(
+            control.dataset.scrollTo ?? control.hash.slice(1),
+          );
 
       if (!target) return;
       event.preventDefault();
