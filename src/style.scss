@@ -625,7 +625,7 @@ h3 {
 .brand-page {
   min-height: 380px;
   padding: 32px;
-  background: linear-gradient(110deg, #f8f4e8 62%, #c9df83 62%);
+  background: linear-gradient(110deg, #f8f4e8 62%, #f6eccb 62%);
 }
 .brand-logo {
   font: 650 19px/0.8 var(--ea-font-display);
@@ -2267,9 +2267,9 @@ h3 {
 }
 
 .product-demo-preview {
-  background: $mint;
+  background: #fffdf7;
   border-radius: 16px;
-  border: 0;
+  border: 1px solid $line;
   padding-inline: clamp(20px, 3vw, 36px);
 
   p { color: $ink; }
@@ -2303,6 +2303,39 @@ h3 {
 
 .product-page .product-cta {
   margin-top: 12px;
+  background: $ink;
+  color: $paper;
+
+  @media (min-width: 761px) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: 32px;
+
+    > h2 {
+      grid-column: 1 / -1;
+    }
+
+    > .blog-actions {
+      margin-top: 0;
+    }
+  }
+
+  .button.primary {
+    background: $paper;
+    border-color: $paper;
+    color: $ink;
+
+    &:hover:not(:disabled) {
+      background: $white;
+      border-color: $white;
+      color: $ink;
+    }
+
+    &:focus-visible {
+      outline-color: $yellow;
+    }
+  }
 }
 
 @media (max-width: 1090px) {
