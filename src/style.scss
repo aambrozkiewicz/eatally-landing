@@ -1311,16 +1311,16 @@ footer {
 footer .wrap {
   display: flex;
   align-items: center;
-  gap: 35px;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px 32px;
+  text-align: center;
 }
 footer p,
 footer a:not(.logo),
 footer span {
-  color: #888;
-  font-size: 10px;
-}
-footer a:not(.logo) {
-  margin-left: auto;
+  color: #bfbfb8;
+  font-size: 14px;
 }
 .contact-dialog {
   width: min(850px, calc(100% - 32px));
@@ -1696,12 +1696,8 @@ footer a:not(.logo) {
     letter-spacing: -2.5px;
   }
   footer .wrap {
-    align-items: flex-start;
     flex-direction: column;
     gap: 12px;
-  }
-  footer a:not(.logo) {
-    margin-left: 0;
   }
   .dialog-copy,
   .contact-form {
